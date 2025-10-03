@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>iFrame</title>
+</head>
+<style>
+     body{
+        background-color: coral;
+    }
+    iframe{
+        width: 260px; 
+        height: 500px;
+        border: 7px solid black ;
+        border-radius: 30px;
+        position:fixed;
+        left: 450px;
+         
+
+    }
+    .notch{
+        background-color:black;
+        width: 100px;
+        height: 20px;
+        border-radius: 30px;
+        position: fixed ;
+        left: 540px;
+        top: 26px;
+    }
+    .camera{
+        background-color: rgba(5, 7, 8, 0.123);
+        width: 15px;
+        height: 14px;
+        border: 1px solid rgba(235, 233, 233, 0.642);
+        border-radius: 40px;
+        position: absolute;
+        top: 2px;
+        left: 15px;
+    }
+    .speaker{
+         background-color: rgba(5, 7, 8, 0.123);
+        width: 40px;
+        height: 5px;
+        border: 1px solid rgba(235, 233, 233, 0.642);
+        border-radius: 10px;
+        position: absolute;
+        top: 7px;
+        left: 50px;
+    }
+    
+</style>
+<body>
+    <iframe src="https://www.wikipedia.org/" ></iframe>
+    <div class="notch">
+        <div class="camera"></div>
+        <div class="speaker"></div>
+    </div>
+</body>
+</html>
